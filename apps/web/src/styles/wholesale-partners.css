@@ -1,0 +1,70 @@
+#journey .bulk-partners {
+  margin-top: 23px;
+  padding-top: 20px;
+  border-top: 1px solid #e8e4d9;
+}
+#journey .bulk-partners h3 {
+  font: 600 17px var(--body);
+  color: #304b31;
+  text-transform: none;
+  margin: 0 0 4px;
+}
+#journey .bulk-partners > p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #7b8672;
+  margin-bottom: 13px;
+}
+#journey .bulk-partner-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+#journey .bulk-partner-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dedfd3;
+  border-radius: 13px;
+  padding: 14px 16px;
+  background: #fffdf9;
+  text-decoration: none;
+  color: #304b31;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+#journey .bulk-partner-link strong {
+  font: 700 18px var(--body);
+  display: block;
+}
+#journey .bulk-partner-link small {
+  font-size: 11px;
+  display: block;
+  color: #849078;
+}
+#journey .bulk-partner-link > span:last-child {
+  font-size: 21px;
+  color: #8c997d;
+}
+#journey .bulk-partner-link:hover {
+  border-color: #749267;
+  background: #f1f5eb;
+}
+#journey .indiamart strong {
+  color: #385790;
+}
+#journey .getdistributors strong {
+  color: #40613b;
+}
+@media (max-width: 480px) {
+  #journey .bulk-partner-links {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #journey .bulk-partner-link {
+    transition: none;
+  }
+}

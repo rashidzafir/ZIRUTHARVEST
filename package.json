@@ -1,0 +1,31 @@
+{
+  "name": "zirutharvest",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @zirut/web",
+    "dev:admin": "npm run dev -w @zirut/admin",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "eslint apps packages scripts",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "tsx --test scripts/*.test.mjs",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
+    "admin:create": "node --env-file-if-exists=.env scripts/create-admin.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9"
+  }
+}

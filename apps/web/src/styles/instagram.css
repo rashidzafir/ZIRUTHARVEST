@@ -1,0 +1,194 @@
+/* Instagram profile feed follows Our story. */
+#instagram {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, #f5eddf, #fffaf2 55%, #edf2e5);
+  color: #304b31;
+  border-block: 1px solid #e3d9c5;
+  margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+  padding-block: clamp(42px, 6vw, 80px);
+}
+#instagram .instagram-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 90px);
+  align-items: center;
+  max-width: 1180px;
+  margin: auto;
+}
+#instagram .instagram-copy {
+  max-width: 490px;
+}
+#instagram .eyebrow {
+  color: #99775c;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#instagram .eyebrow svg {
+  width: 20px;
+  height: 20px;
+}
+#instagram h2 {
+  font:
+    600 clamp(38px, 4vw, 60px)/1.08 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: #304b31;
+  margin: 17px 0 20px;
+}
+#instagram .instagram-lead {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #748067;
+  max-width: 430px;
+}
+#instagram .instagram-profile {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 28px 0;
+  text-decoration: none;
+  width: fit-content;
+}
+#instagram .instagram-avatar {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid #b3bca4;
+  outline: 4px solid #ece5d5;
+  outline-offset: 3px;
+  background: #304b31;
+  border-radius: 50%;
+  color: #f9f2df;
+  font:
+    600 20px "Cormorant Garamond",
+    Georgia,
+    serif;
+  margin: 4px 7px 4px 4px;
+}
+#instagram .instagram-profile strong {
+  display: block;
+  font-size: 20px;
+  color: #304b31;
+}
+#instagram .instagram-profile small {
+  font-size: 14px;
+  color: #8d927e;
+}
+#instagram .instagram-follow {
+  background: #304b31;
+  border-color: #304b31;
+  color: #fffaf0;
+  gap: 10px;
+  padding: 12px 24px;
+}
+#instagram .instagram-follow:hover {
+  background: #466344;
+  color: #fffaf0;
+}
+#instagram .instagram-follow svg {
+  width: 21px;
+  height: 21px;
+}
+#instagram .instagram-feed-frame {
+  width: 100%;
+  max-width: 540px;
+  justify-self: center;
+  background: #fff;
+  border: 1px solid #e6dfd3;
+  box-shadow: 0 18px 45px #53623b12;
+  border-radius: 25px;
+  overflow: hidden;
+  padding: 16px;
+}
+#instagram .instagram-feed-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 4px 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee9df;
+  color: #7c826e;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+#instagram .instagram-feed-heading svg {
+  width: 20px;
+  height: 20px;
+  color: #8a705c;
+}
+#instagram .instagram-media {
+  margin: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 12px !important;
+}
+#instagram iframe.instagram-media {
+  background: white;
+}
+#instagram .instagram-embed-fallback {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 45px 24px;
+  min-height: 360px;
+  background: radial-gradient(ellipse at center, #f4eadb, #faf9f5);
+  border-radius: 15px;
+  color: #304b31;
+}
+#instagram .instagram-embed-fallback > svg {
+  width: 44px;
+  height: 44px;
+  color: #9c7e62;
+}
+#instagram .instagram-embed-fallback p {
+  color: #7c836f;
+  max-width: 290px;
+  font-size: 16px;
+}
+#instagram .instagram-open {
+  font-weight: 600;
+  color: #304b31;
+  text-underline-offset: 4px;
+}
+#instagram .instagram-feed-link {
+  display: block;
+  text-align: center;
+  margin: 14px 0 3px;
+  font-size: 13px;
+  color: #7d856f;
+  text-underline-offset: 3px;
+}
+@media (max-width: 760px) {
+  #instagram .instagram-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  #instagram .instagram-copy {
+    max-width: 540px;
+    margin: auto;
+    width: 100%;
+  }
+  #instagram h2 {
+    font-size: 42px;
+  }
+  #instagram .instagram-lead {
+    font-size: 17px;
+  }
+  #instagram .instagram-feed-frame {
+    padding: 12px;
+    border-radius: 20px;
+  }
+  #instagram .instagram-embed-fallback {
+    min-height: 300px;
+  }
+}

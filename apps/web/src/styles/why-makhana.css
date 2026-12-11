@@ -1,0 +1,305 @@
+/* A soft Bihar pond setting for Why makhana. */
+#why {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #f1f5e9;
+  color: #264b3b;
+  padding-block: clamp(48px, 6vw, 90px) clamp(110px, 12vw, 175px);
+  margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+}
+#why .why-water {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 75% 12%, #fffcefbd, transparent 52%),
+    linear-gradient(155deg, #f3f5e7, #e9f0e2 55%, #cee2d7);
+}
+#why .why-water-glow {
+  position: absolute;
+  inset: 0;
+  background: repeating-radial-gradient(
+    ellipse at 84% 95%,
+    transparent 0 45px,
+    #ffffff24 47px 49px,
+    transparent 52px 95px
+  );
+  opacity: 0.65;
+}
+#why .why-pond-art {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 100%;
+  min-height: 700px;
+  opacity: 0.85;
+}
+#why .why-content {
+  position: relative;
+  z-index: 1;
+}
+#why .head {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+  align-items: center;
+}
+#why .eyebrow {
+  color: #6a8060;
+  font-size: 12px;
+  letter-spacing: 0.19em;
+}
+#why h2 {
+  font:
+    600 clamp(34px, 4.3vw, 64px)/1.08 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: #284c39;
+}
+#why h2 span {
+  color: #66845c;
+}
+#why .head > p {
+  max-width: 620px;
+  color: #62735b;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 9px;
+}
+#why .why-natural-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.7fr);
+  gap: 28px;
+  align-items: stretch;
+}
+#why .why-origin {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: clamp(24px, 2.6vw, 40px);
+  border: 1px solid #cbd9bf;
+  border-radius: 30px 30px 80px 30px;
+  background: linear-gradient(150deg, #f8faefed, #e1ead7e8);
+  box-shadow: 0 14px 40px #526e4210;
+}
+#why .why-origin-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #56784d;
+}
+#why .why-origin-label svg {
+  width: 19px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+#why .why-origin h3 {
+  font:
+    600 clamp(29px, 2.7vw, 42px)/1.14 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: #2d513d;
+  margin: 24px 0 18px;
+}
+#why .why-origin > p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #617054;
+}
+#why .why-origin > p + p {
+  margin-top: 14px;
+}
+#why .why-origin-trail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 24px 0;
+}
+#why .why-origin-trail span {
+  font-size: 11px;
+  border: 1px solid #bfcfb0;
+  background: #f5f7ea;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #57704b;
+}
+#why .why-source {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 13px;
+  color: #496b3e;
+  text-underline-offset: 4px;
+}
+#why .why-benefits {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+#why .why-benefits > div {
+  padding: 24px 21px;
+  background: #fffdf5de;
+  border: 1px solid #dbe2ce;
+  border-radius: 22px;
+  box-shadow: 0 5px 18px #47663e06;
+  backdrop-filter: blur(5px);
+}
+#why .why-card-number {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #91a077;
+  margin-bottom: 16px;
+}
+#why .why-benefits h3 {
+  font:
+    600 24px/1.15 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: #34553b;
+  margin-bottom: 12px;
+}
+#why .why-benefits p {
+  font-size: 15px;
+  color: #68735e;
+  line-height: 1.65;
+}
+#why .why-pond-note {
+  text-align: center;
+  font:
+    italic 500 20px/1.4 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: #4a6b58;
+  margin-top: 38px;
+}
+#why .why-pond-note span {
+  display: inline-block;
+  margin-right: 8px;
+  color: #aa9470;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #why .why-current {
+    animation: why-water-drift 12s ease-in-out infinite alternate;
+  }
+  #why .why-current-slow {
+    animation-duration: 18s;
+    animation-delay: -4s;
+  }
+  #why .why-water-glow {
+    animation: why-water-light 10s ease-in-out infinite alternate;
+  }
+  #why .why-flower {
+    transform-box: fill-box;
+    transform-origin: 50% 95%;
+    animation: why-lotus-sway 9s ease-in-out infinite;
+  }
+  #why .why-flower-late {
+    animation-delay: -4s;
+  }
+  #why .why-ripple {
+    animation: why-ripple-shimmer 7s ease-in-out infinite;
+  }
+  #why .why-ripple-second {
+    animation-delay: -3s;
+  }
+  @keyframes why-water-drift {
+    from {
+      translate: -14px 0;
+    }
+    to {
+      translate: 14px 5px;
+    }
+  }
+  @keyframes why-water-light {
+    from {
+      opacity: 0.35;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0.8;
+      transform: scale(1.04);
+    }
+  }
+  @keyframes why-lotus-sway {
+    0%,
+    100% {
+      rotate: -1.5deg;
+    }
+    50% {
+      rotate: 1.5deg;
+    }
+  }
+  @keyframes why-ripple-shimmer {
+    0%,
+    100% {
+      opacity: 0.15;
+    }
+    50% {
+      opacity: 0.4;
+    }
+  }
+}
+@media (max-width: 1150px) {
+  #why .why-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #why .why-natural-layout {
+    grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.3fr);
+    gap: 20px;
+  }
+}
+@media (max-width: 760px) {
+  #why .why-natural-layout {
+    grid-template-columns: 1fr;
+  }
+  #why .head {
+    margin-bottom: 28px;
+  }
+  #why .head > p {
+    font-size: 16px;
+  }
+  #why .why-origin {
+    border-radius: 25px 25px 55px 25px;
+  }
+  #why .why-origin h3 br {
+    display: none;
+  }
+  #why .why-pond-art {
+    width: 150%;
+    max-width: none;
+    left: -25%;
+    opacity: 0.65;
+  }
+  #why .why-benefits > div {
+    padding: 20px 17px;
+  }
+  #why .why-benefits h3 {
+    font-size: 23px;
+  }
+  #why .why-pond-note {
+    max-width: 320px;
+    margin: 30px auto 0;
+  }
+  #why .why-benefits {
+    gap: 12px;
+  }
+}
+@media (max-width: 420px) {
+  #why .why-benefits {
+    grid-template-columns: 1fr;
+  }
+  #why .why-benefits > div {
+    padding: 23px;
+  }
+  #why .why-card-number {
+    margin-bottom: 10px;
+  }
+}

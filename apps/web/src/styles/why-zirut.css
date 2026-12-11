@@ -1,0 +1,148 @@
+/* Brand benefits replace the recently viewed section. */
+#choose-zirut {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 440px;
+  background: linear-gradient(115deg, #fcf1e3, #fff5ee 52%, #faeddf);
+  color: #304b31;
+  padding-block: clamp(55px, 7vw, 100px) 62px;
+  margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+  border-block: 1px solid #e9dccb;
+}
+#choose-zirut > .wrap {
+  position: relative;
+  z-index: 1;
+}
+#choose-zirut .choose-title {
+  text-align: center;
+  font: 700 clamp(30px, 3.5vw, 58px)/1.15 var(--body);
+  text-transform: uppercase;
+  color: #304b31;
+  margin: 0 auto 62px;
+  max-width: 1000px;
+}
+#choose-zirut .choose-title em {
+  font-weight: 400;
+  color: #91765d;
+  font-style: italic;
+}
+#choose-zirut .choose-title::after {
+  content: "";
+  display: block;
+  width: 110px;
+  height: 4px;
+  background: #91765d;
+  border-radius: 5px;
+  margin: 18px auto 0;
+}
+#choose-zirut .choose-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0 65px;
+}
+#choose-zirut .choose-benefits li {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#choose-zirut .choose-icon {
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  background: #fff;
+  border: 1px solid #faf8f5;
+  border-radius: 50%;
+  box-shadow: 0 3px 5px #5f4d3920;
+  margin-bottom: 20px;
+  color: #455346;
+}
+#choose-zirut .choose-icon svg {
+  width: 36px;
+  height: 36px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#choose-zirut h3 {
+  font: 600 clamp(19px, 1.65vw, 27px)/1.2 var(--body);
+  color: #304b31;
+}
+#choose-zirut .choose-caption {
+  color: #b09b86;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+#choose-zirut .choose-botanicals {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+#choose-zirut .choose-line-art {
+  fill: none;
+  stroke: #b78e63;
+  stroke-width: 1.1;
+  opacity: 0.45;
+}
+#choose-zirut .choose-faint-art {
+  fill: none;
+  stroke: #c5ac86;
+  stroke-width: 1;
+  opacity: 0.1;
+}
+@media (max-width: 900px) {
+  #choose-zirut .choose-benefits {
+    padding: 0 25px;
+    gap: 26px 18px;
+  }
+  #choose-zirut .choose-caption {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+  #choose-zirut .choose-title {
+    margin-bottom: 42px;
+  }
+  #choose-zirut h3 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 650px) {
+  #choose-zirut .choose-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 8px;
+    gap: 32px 14px;
+  }
+  #choose-zirut .choose-icon {
+    width: 68px;
+    height: 68px;
+    margin-bottom: 14px;
+  }
+  #choose-zirut .choose-title {
+    max-width: 360px;
+    font-size: 32px;
+  }
+  #choose-zirut .choose-caption {
+    font-size: 10px;
+  }
+  #choose-zirut .choose-line-art {
+    opacity: 0.22;
+  }
+  #choose-zirut {
+    padding-block: 48px;
+  }
+}

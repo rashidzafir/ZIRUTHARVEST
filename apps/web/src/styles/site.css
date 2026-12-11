@@ -1,0 +1,44 @@
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 8px 16px;
+  color: var(--fg);
+  background: var(--surface);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+button.art {
+  display: grid;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.empty-cart {
+  padding-block: 1.5rem;
+}
+.checkout-result {
+  display: grid;
+  gap: 12px;
+  padding-block: 12px;
+  overflow-wrap: anywhere;
+}
+.checkout-result .btn {
+  justify-self: start;
+}
+.market-links {
+  margin-top: 12px;
+}
+.market-links .shops {
+  display: flex;
+  flex-wrap: wrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,181 @@
+/* Direct-support bulk quote popup. */
+#bulk-quote-dialog {
+  padding: 0;
+  border: 0;
+  outline: 0;
+  border-radius: 38px;
+  width: min(475px, calc(100% - 28px));
+  max-height: 94dvh;
+  background: #fff;
+  color: #304b31;
+  overflow: auto;
+  color-scheme: light;
+  box-shadow: 0 25px 80px #14231940;
+}
+#bulk-quote-dialog::backdrop {
+  background: #23332266;
+  backdrop-filter: blur(5px);
+}
+#bulk-quote-dialog .bulk-quote-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #304b31;
+  color: #fff;
+  padding: 30px;
+  min-height: 120px;
+}
+#bulk-quote-dialog .bulk-quote-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  flex: none;
+  border-radius: 19px;
+  background: #ffffff16;
+}
+#bulk-quote-dialog .bulk-quote-icon svg {
+  width: 33px;
+  height: 33px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  fill: none;
+}
+#bulk-quote-dialog h2 {
+  font: 700 25px/1.1 var(--body);
+  color: white;
+  text-transform: uppercase;
+}
+#bulk-quote-dialog .bulk-quote-header p {
+  font: italic 700 13px var(--body);
+  letter-spacing: 0.06em;
+  color: #acb9a6;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+#bulk-quote-dialog .bulk-quote-close {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  font: 30px/1 var(--body);
+  border: 0;
+  background: none;
+  color: #b2bda9;
+  cursor: pointer;
+  padding: 3px 7px;
+}
+#bulk-quote-dialog #bulk-form {
+  display: grid;
+  gap: 27px;
+  padding: 30px 40px 37px;
+}
+#bulk-quote-dialog .bulk-popup-field {
+  display: grid;
+  gap: 5px;
+  color: #a4b09d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+#bulk-quote-dialog .bulk-popup-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 65px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background: #f3f5f1;
+  color: #53684d;
+  padding: 17px 23px;
+  font: 600 18px var(--body);
+  letter-spacing: 0.02em;
+}
+#bulk-quote-dialog .bulk-popup-field input::placeholder {
+  color: #97a391;
+  opacity: 1;
+}
+#bulk-quote-dialog .bulk-popup-field input:focus-visible {
+  outline: 2px solid #6b855f;
+  outline-offset: 2px;
+}
+#bulk-quote-dialog .bulk-popup-context {
+  font-size: 13px;
+  color: #74856b;
+  line-height: 1.5;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eef0e9;
+  margin-bottom: -3px;
+}
+#bulk-quote-dialog .bulk-popup-context strong {
+  display: block;
+  color: #304b31;
+  font-size: 15px;
+}
+#bulk-quote-dialog #bulk-quote-quantity-help {
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 400;
+  color: #8a9683;
+}
+#bulk-quote-dialog .bulk-popup-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 0;
+  border-radius: 16px;
+  background: #304b31;
+  color: #fff;
+  min-height: 73px;
+  box-shadow: 0 12px 20px #304b3125;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font: 700 15px var(--body);
+  cursor: pointer;
+}
+#bulk-quote-dialog .bulk-popup-submit:hover {
+  background: #42613c;
+}
+#bulk-quote-dialog .bulk-popup-submit svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  fill: none;
+}
+#bulk-quote-dialog .bulk-popup-note {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #8b9684;
+  margin-top: -12px;
+  text-align: center;
+}
+body:has(#bulk-quote-dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 480px) {
+  #bulk-quote-dialog {
+    border-radius: 30px;
+  }
+  #bulk-quote-dialog .bulk-quote-header {
+    padding: 26px 24px;
+    gap: 16px;
+    min-height: 108px;
+  }
+  #bulk-quote-dialog #bulk-form {
+    padding: 24px 28px 30px;
+    gap: 22px;
+  }
+  #bulk-quote-dialog .bulk-quote-close {
+    right: 18px;
+    top: 20px;
+  }
+  #bulk-quote-dialog h2 {
+    font-size: 24px;
+  }
+  #bulk-quote-dialog .bulk-popup-field input {
+    min-height: 61px;
+  }
+}
